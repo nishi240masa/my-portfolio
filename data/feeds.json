@@ -11,9 +11,19 @@
   ],
   "github": [
     {
+      "title": "nishi240masa/no-smoking-countdown",
+      "url": "https://github.com/nishi240masa/no-smoking-countdown",
+      "publishedAt": "2026-12-14T04:10:03Z",
+      "source": "github",
+      "meta": {
+        "stars": 0,
+        "language": "JavaScript"
+      }
+    },
+    {
       "title": "nishi240masa/my-portfolio",
       "url": "https://github.com/nishi240masa/my-portfolio",
-      "publishedAt": "2026-12-12T13:18:48Z",
+      "publishedAt": "2026-12-13T11:11:58Z",
       "source": "github",
       "meta": {
         "stars": 0,
@@ -171,5 +181,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T11:11:56.868Z"
+  "updatedAt": "2026-12-14T11:57:24.109Z"
 }
